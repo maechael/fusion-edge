@@ -1,0 +1,1 @@
+<img style="max-width: 150px;" src="<?php echo url("../storage/app/public/Logo-text.png"); ?>">
